@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tsenat | Web Developer & Database Admin</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">TSINAT.</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#specialties">What I Do</a></li>
+            <li><a href="#hobbies">Interests</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark Mode">🌙</button>
+    </nav>
+
+    <header id="home">
+        <div class="hero-text">
+            <h1>Hi, I am <span class="highlight">Tsinat</span></h1>
+            <h2 id="typewriter"></h2>
+            <p>Crafting clear, clean, and unique functional architectures. A tech student dedicated to structuring seamless data systems and designing crisp user interfaces.</p>
+            <a href="#contact" class="btn">Let's Connect</a>
+        </div>
+        <div class="hero-img-container">
+            <div class="profile-frame">
+                <img src="IMG_20260304_135450_369.jpg" alt="Tsenat Portfolio Picture">
+            </div>
+        </div>
+    </header>
+
+    <section id="specialties" class="alt-bg">
+        <h2 class="section-title">My Technical Specialties</h2>
+        <div class="work-grid">
+            <div class="work-card">
+                <div class="icon">💻</div>
+                <h3>Web Development</h3>
+                <p>Building functional, clear, and high-performance modern websites with clean code structure and accessible design practices.</p>
+            </div>
+            <div class="work-card">
+                <div class="icon">🗄️</div>
+                <h3>Database Administration</h3>
+                <p>Designing optimal schemas, writing efficient queries, and ensuring data integrity, security, and organized structures.</p>
+            </div>
+            <div class="work-card">
+                <div class="icon">✨</div>
+                <h3>Unique Execution</h3>
+                <p>Blending technical structure with unique logic to create minimal, readable layouts for maximum user efficiency.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="hobbies">
+        <h2 class="section-title">When I'm Offline</h2>
+        <div class="hobbies-container">
+            <div class="hobby-item">
+                <span>📚</span>
+                <h4>Reading Books</h4>
+            </div>
+            <div class="hobby-item">
+                <span>🎬</span>
+                <h4>Watching Movies</h4>
+            </div>
+            <div class="hobby-item">
+                <span>🎵</span>
+                <h4>Listening to Music</h4>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="alt-bg">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-container">
+            <form id="portfolio-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea rows="5" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn submit-btn">Send Message</button>
+            </form>
+            <div id="form-feedback" class="feedback-msg"></div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Tsenat. Designed with clarity & structure.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
